@@ -1,0 +1,24 @@
+Cargo.lock
+  h_9df9c32c3f321d 995,997,1400,1402
+Cargo.toml
+  h_9df9c32c3f321d 92,96
+src/forge/mod.rs
+  h_9df9c32c3f321d 362
+src/slug.rs
+  h_9df9c32c3f321d 580
+src/vcs/git/libgit2.rs
+  h_9df9c32c3f321d 89,97
+src/vcs/git/repository.rs
+  h_9df9c32c3f321d 40,56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5d6a6e0f01eca24da98ca70f63ff5305acfe5f17",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
